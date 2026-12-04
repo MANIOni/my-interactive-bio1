@@ -8,7 +8,7 @@ const About = () => {
       degree: "B.Tech in Information Technology",
       institution: "Erode Sengunthar Engineering College",
       year: "2022 - 2026",
-      grade: "7.6 CGPA"
+      grade: "8.0 CGPA"
     },
     {
       degree: "Higher Secondary Certificate",
@@ -25,7 +25,7 @@ const About = () => {
   ];
 
   const skills = [
-    "Java", "SQL", "HTML & CSS", "React", "MongoDB", "Express.js", 
+    "Java", "SQL", "HTML & CSS", "React", "MongoDB", 
     "JWT Authentication", "Problem Solving", "Communication", "Time Management"
   ];
 
