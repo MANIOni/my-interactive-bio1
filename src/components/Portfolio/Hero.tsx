@@ -42,7 +42,7 @@ const Hero = () => {
             </h1>
             
             <h2 className="text-2xl lg:text-3xl text-muted-foreground mb-6">
-              Software Engineering Student
+              Software Developer
             </h2>
             
             <p className="text-lg text-muted-foreground mb-8 max-w-2xl">
