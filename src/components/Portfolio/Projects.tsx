@@ -17,7 +17,7 @@ const Projects = () => {
         "User permission system"
       ],
       icon: <Shield className="h-6 w-6" />,
-      liveUrl: "https://academia-1-c0bl.onrender.com", 
+      liveUrl: "https://academia-six-iota.vercel.app/", 
       githubUrl: "https://github.com/MANIOni", 
       status: "Production Ready"
     },
