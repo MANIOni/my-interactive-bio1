@@ -60,7 +60,7 @@ const About = () => {
             About <span className="hero-text">Me</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            A passionate software engineering student with a drive to create innovative solutions 
+            A passionate software engineer with a drive to create innovative solutions 
             and contribute to cutting-edge technology projects.
           </p>
         </div>
@@ -90,7 +90,7 @@ const About = () => {
                 </div>
                 <div>
                   <span className="text-muted-foreground">Location:</span>
-                  <span className="ml-2 text-foreground">Sorathur, Cuddalore</span>
+                  <span className="ml-2 text-foreground">Saidapet, Chennai</span>
                 </div>
               </div>
             </CardContent>
