@@ -134,7 +134,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-foreground">Location</h3>
-                    <p className="text-sm text-accent">Sorathur, Cuddalore, Tamil Nadu</p>
+                    <p className="text-sm text-accent">19/21 Flower Street,saidapet, Chennai, Tamil Nadu</p>
                   </div>
                 </div>
               </CardContent>
